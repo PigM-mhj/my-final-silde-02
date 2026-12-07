@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="서울시설공단 사무·법정 직무 취업 준비 강점 소개">
+  <title>경험 있는 준비된 인재 | 서울시설공단 사무·법정</title>
+
+  <style>
+    :root {
+      --navy: #102b5c;
+      --blue: #1769aa;
+      --sky: #8ed8f8;
+      --pale: #eaf7ff;
+      --ink: #17304f;
+      --muted: #58718d;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Pretendard", "Noto Sans KR",
+        "Malgun Gothic", sans-serif;
+      color: var(--ink);
+
+      background:
+        radial-gradient(
+          circle at 12% 15%,
+          rgba(142,216,248,.38),
+          transparent 28%
+        ),
+        radial-gradient(
+          circle at 88% 82%,
+          rgba(23,105,170,.18),
+          transparent 30%
+        ),
+        linear-gradient(
+          135deg,
+          #f4fbff 0%,
+          #e7f4ff 48%,
+          #d9edff 100%
+        );
+
+      display: grid;
+      place-items: center;
+      padding: 34px 18px;
+    }
+
+    .page {
+      width: min(100%, 980px);
+      min-height: 680px;
+      position: relative;
+      overflow: hidden;
+
+      border: 1px solid rgba(255,255,255,.9);
+      border-radius: 30px;
+      background: rgba(255,255,255,.88);
+
+      box-shadow: 0 24px 70px rgba(16,43,92,.16);
+      padding: clamp(28px, 6vw, 68px);
+    }
+
+    .page::before {
+      content: "";
+      position: absolute;
+      width: 360px;
+      height: 360px;
+      border-radius: 50%;
+
+      background: linear-gradient(
+        145deg,
+        rgba(142,216,248,.55),
+        rgba(23,105,170,.08)
+      );
+
+      top: -190px;
+      right: -110px;
+    }
+
+    .page::after {
+      content: "";
+      position: absolute;
+      width: 230px;
+      height: 230px;
+      border: 1px solid rgba(23,105,170,.16);
+      border-radius: 50%;
+      bottom: -135px;
+      left: -95px;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+
+      padding: 9px 15px;
+      border-radius: 999px;
+
+      color: var(--navy);
+      background: var(--pale);
+
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: .04em;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--blue);
+      box-shadow: 0 0 0 4px rgba(23,105,170,.12);
+    }
+
+    h1 {
+      margin: 34px 0 12px;
+      color: var(--navy);
+
+      font-size: clamp(36px, 6.2vw, 62px);
+      line-height: 1.15;
+      letter-spacing: -.055em;
+      font-weight: 900;
+    }
+
+    h1 span {
+      color: var(--blue);
+    }
+
+    .subtitle {
+      margin: 0;
+
+      font-size: clamp(17px, 2.2vw, 21px);
+      line-height: 1.7;
+
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .divider {
+      width: 74px;
+      height: 5px;
+      margin: 34px 0 30px;
+      border-radius: 10px;
+
+      background: linear-gradient(
+        90deg,
+        var(--blue),
+        var(--sky)
+      );
+    }
+
+    .intro-label {
+      margin: 0 0 12px;
+      color: var(--blue);
+
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: .1em;
+    }
+
+    .intro {
+      margin: 0;
+      max-width: 760px;
+
+      color: #294766;
+      font-size: clamp(17px, 2vw, 20px);
+      line-height: 1.8;
+      font-weight: 500;
+      word-break: keep-all;
+    }
+
+    .intro strong {
+      color: var(--navy);
+      font-weight: 900;
+    }
+
+    .strengths {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 38px;
+    }
+
+    .strength {
+      min-height: 142px;
+      padding: 22px 23px;
+      border-radius: 20px;
+
+      background: linear-gradient(
+        145deg,
+        #f3fbff,
+        #e5f3ff
+      );
+
+      border: 1px solid #d4eaff;
+    }
+
+    .number {
+      display: block;
+      margin-bottom: 12px;
+
+      color: #4b9bd0;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: .12em;
+    }
+
+    .strength h2 {
+      margin: 0 0 8px;
+      color: var(--navy);
+      font-size: 19px;
+      font-weight: 900;
+    }
+
+    .strength p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .closing {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+
+      margin-top: 36px;
+      padding-top: 22px;
+
+      border-top: 1px solid #dceaf6;
+    }
+
+    .closing strong {
+      color: var(--navy);
+      font-size: clamp(18px, 2.4vw, 23px);
+      font-weight: 900;
+      letter-spacing: -.03em;
+    }
+
+    .closing span {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    /* 모바일 화면 대응 */
+
+    @media (max-width: 620px) {
+      .page {
+        min-height: auto;
+        border-radius: 22px;
+      }
+
+      .strengths {
+        grid-template-columns: 1fr;
+      }
+
+      .strength {
+        min-height: 0;
+      }
+
+      .closing {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .closing span {
+        text-align: left;
+      }
+    }
+
+    /* 인쇄 화면 대응 */
+
+    @media print {
+      body {
+        padding: 0;
+        background: white;
+      }
+
+      .page {
+        width: 100%;
+        min-height: 100vh;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="page">
+
+    <div class="content">
+
+      <!-- 상단 기관 및 직무 -->
+
+      <div class="eyebrow">
+        <span class="dot"></span>
+        SEOUL FACILITIES CORPORATION · OFFICE / LAW
+      </div>
+
+      <!-- 메인 제목 -->
+
+      <h1>
+        경험 있는<br>
+        <span>준비된 인재!</span>
+      </h1>
+
+      <p class="subtitle">
+        서울시설공단 사무·법정 직무를 향해,<br>
+        현장 경험을 바탕으로 한 걸음씩 준비하고 있습니다.
+      </p>
+
+      <div class="divider"></div>
+
+      <!-- 핵심 소개 -->
+
+      <p class="intro-label">MY STRENGTH</p>
+
+      <p class="intro">
+        저의 강점은
+        <strong>
+          두 차례의 인턴 경험을 통해 조직과 업무 환경을
+          경험하며 쌓은 실무 적응력
+        </strong>입니다.
+
+        한국갤럽과 성남문화재단에서의 현장실습을 통해
+        다양한 조직의 업무 환경을 접했고,
+        새로운 업무를 배우고 맡은 역할에 책임감 있게
+        임하는 자세를 길렀습니다.
+
+        이러한 경험을 바탕으로 서울시설공단에서도
+        <strong>
+          빠르게 배우고 성실하게 기여하는 준비된 인재
+        </strong>가 되겠습니다.
+      </p>
+
+      <!-- 핵심 강점 카드 -->
+
+      <section class="strengths" aria-label="핵심 강점">
+
+        <article class="strength">
+
+          <span class="number">STRENGTH 01</span>
+
+          <h2>인턴 경험 2회</h2>
+
+          <p>
+            <strong>한국갤럽 · 성남문화재단</strong><br>
+            서로 다른 조직의 업무 환경을 경험한 현장실습 이력
+          </p>
+
+        </article>
+
+        <article class="strength">
+
+          <span class="number">STRENGTH 02</span>
+
+          <h2>실무 적응력</h2>
+
+          <p>
+            <strong>새로운 환경에 대한 이해와 적응</strong><br>
+            조직의 업무 방식과 맡은 역할을 익히려는 자세
+          </p>
+
+        </article>
+
+      </section>
+
+      <!-- 하단 마무리 -->
+
+      <div class="closing">
+
+        <strong>
+          경험을 바탕으로, 신뢰받는 구성원으로.
+        </strong>
+
+        <span>
+          서울시설공단 사무·법정 직무 지원자
+        </span>
+
+      </div>
+
+    </div>
+
+  </main>
+
+</body>
+</html>
